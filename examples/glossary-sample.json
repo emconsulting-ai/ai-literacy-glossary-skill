@@ -1,0 +1,148 @@
+{
+  "titulo": "Glossário de Literacia em IA (exemplo)",
+  "publico": "Profissionais não técnicos",
+  "verbetes": [
+    {
+      "termo": "Inteligência artificial (IA)",
+      "nivel": 1,
+      "definicao": "Área da computação que cria sistemas capazes de realizar tarefas que normalmente exigiriam inteligência humana, como entender textos, reconhecer imagens ou tomar decisões simples.",
+      "ilustrando_o_conceito": "Pense em um estagiário muito rápido que leu milhões de documentos. Ele não pensa como você, mas aprendeu a reconhecer padrões e a responder de forma útil na maior parte das vezes.",
+      "exemplo_pratico": "O filtro de spam do seu e-mail decide sozinho quais mensagens são lixo eletrônico, com base em padrões aprendidos de bilhões de mensagens anteriores.",
+      "fonte": null,
+      "veja_tambem": [
+        "Aprendizado de máquina (machine learning)"
+      ]
+    },
+    {
+      "termo": "Aprendizado de máquina (machine learning)",
+      "nivel": 2,
+      "definicao": "Forma de criar IA em que o sistema aprende com exemplos, em vez de seguir regras escritas uma a uma por um programador.",
+      "ilustrando_o_conceito": "Ninguém ensina uma criança a reconhecer cachorros com uma lista de regras. Ela vê muitos cachorros e aprende sozinha. O aprendizado de máquina funciona de modo parecido, só que com dados.",
+      "exemplo_pratico": "Uma loja virtual recomenda produtos analisando o histórico de compras de clientes com gostos parecidos com os seus.",
+      "fonte": null,
+      "veja_tambem": [
+        "Inteligência artificial (IA)"
+      ]
+    },
+    {
+      "termo": "Modelo de linguagem (LLM)",
+      "nivel": 3,
+      "definicao": "Sistema de IA treinado com grandes volumes de texto para prever a próxima palavra de uma frase, o que permite escrever, resumir, traduzir e responder perguntas.",
+      "ilustrando_o_conceito": "É como o corretor automático do celular, mas em escala gigantesca: em vez de sugerir uma palavra, ele consegue continuar um texto inteiro de forma coerente.",
+      "exemplo_pratico": "Os assistentes de conversa mais conhecidos são construídos sobre modelos de linguagem baseados na arquitetura Transformer, apresentada em um artigo científico de 2017.",
+      "fonte": {
+        "titulo": "Attention Is All You Need (arXiv, 2017)",
+        "url": "https://arxiv.org/abs/1706.03762"
+      },
+      "veja_tambem": [
+        "Token",
+        "Prompt"
+      ]
+    },
+    {
+      "termo": "Prompt",
+      "nivel": 4,
+      "definicao": "A instrução ou pergunta que você escreve para a IA. Quanto mais claro o prompt, melhor tende a ser a resposta.",
+      "ilustrando_o_conceito": "Pedir algo à IA é como passar uma tarefa a um colega novo: se você só diz 'faz um relatório', ele chuta; se diz para quem é, o objetivo e o formato, ele acerta.",
+      "exemplo_pratico": "Em vez de 'resuma este contrato', escreva: 'resuma este contrato em 5 tópicos para um gerente comercial, destacando prazos e multas'.",
+      "fonte": null,
+      "veja_tambem": [
+        "Modelo de linguagem (LLM)"
+      ]
+    },
+    {
+      "termo": "Alucinação",
+      "nivel": 5,
+      "definicao": "Quando a IA gera uma informação falsa ou inventada, mas apresentada com total confiança.",
+      "ilustrando_o_conceito": "É como alguém que, para não admitir que não sabe, responde com segurança algo que parece certo. Soa convincente, mas precisa ser conferido.",
+      "exemplo_pratico": "Uma IA pode citar um livro, uma lei ou uma decisão judicial que não existe. Por isso, toda referência importante gerada por IA deve ser verificada na fonte original.",
+      "fonte": null,
+      "veja_tambem": [
+        "RAG (geração aumentada por recuperação)"
+      ]
+    },
+    {
+      "termo": "Token",
+      "nivel": 6,
+      "definicao": "Pedaço de texto (uma palavra, parte de uma palavra ou um sinal) que o modelo de linguagem usa como unidade de leitura e de cobrança.",
+      "ilustrando_o_conceito": "Assim como um texto pode ser contado em palavras ou caracteres, a IA conta em tokens. Palavras longas ou raras costumam virar vários tokens.",
+      "exemplo_pratico": "Serviços de IA geralmente cobram por quantidade de tokens de entrada e de saída, então textos mais enxutos custam menos.",
+      "fonte": null,
+      "veja_tambem": [
+        "Modelo de linguagem (LLM)"
+      ]
+    },
+    {
+      "termo": "RAG (geração aumentada por recuperação)",
+      "nivel": 7,
+      "definicao": "Técnica em que a IA primeiro busca trechos relevantes em uma base de documentos e só depois escreve a resposta usando esses trechos.",
+      "ilustrando_o_conceito": "É a diferença entre fazer uma prova de memória e fazer uma prova com consulta: com o material certo na mão, a resposta fica mais precisa e dá para mostrar de onde veio.",
+      "exemplo_pratico": "Um assistente interno responde dúvidas sobre políticas de RH consultando o manual da empresa e citando a seção usada. A técnica foi descrita em um artigo científico de 2020.",
+      "fonte": {
+        "titulo": "Retrieval-Augmented Generation for Knowledge-Intensive NLP Tasks (arXiv, 2020)",
+        "url": "https://arxiv.org/abs/2005.11401"
+      },
+      "veja_tambem": [
+        "Alucinação"
+      ]
+    },
+    {
+      "termo": "Agente de IA",
+      "nivel": 8,
+      "definicao": "Sistema de IA que, além de responder, executa ações em etapas para cumprir um objetivo, usando ferramentas como busca, planilhas ou sistemas da empresa.",
+      "ilustrando_o_conceito": "Um chatbot é como um atendente que só conversa. Um agente é como um assistente que também abre o sistema, preenche o formulário e te avisa quando terminou.",
+      "exemplo_pratico": "Um agente recebe uma nota fiscal por e-mail, extrai os dados, confere com o pedido de compra e registra o lançamento, pedindo aprovação humana quando algo não bate.",
+      "fonte": null,
+      "veja_tambem": [
+        "Avaliação (evals)"
+      ]
+    },
+    {
+      "termo": "LGPD",
+      "nivel": 9,
+      "definicao": "Lei Geral de Proteção de Dados Pessoais (Lei nº 13.709/2018), que define regras para coleta, uso e compartilhamento de dados pessoais no Brasil.",
+      "ilustrando_o_conceito": "Dados pessoais são como as chaves da casa de alguém: você só pode usá-las com um bom motivo, pelo tempo necessário, e tem que guardá-las com cuidado.",
+      "exemplo_pratico": "Antes de enviar uma planilha de clientes para uma ferramenta de IA, a empresa precisa avaliar a base legal, minimizar os dados e verificar onde eles serão processados.",
+      "fonte": {
+        "titulo": "Lei nº 13.709/2018 (Planalto)",
+        "url": "https://www.planalto.gov.br/ccivil_03/_ato2015-2018/2018/lei/l13709.htm"
+      },
+      "veja_tambem": [
+        "Shadow AI"
+      ]
+    },
+    {
+      "termo": "Shadow AI",
+      "nivel": 10,
+      "definicao": "Uso de ferramentas de IA por funcionários sem conhecimento ou aprovação da empresa.",
+      "ilustrando_o_conceito": "É como cada pessoa levar um pen drive pessoal para o trabalho: resolve o problema na hora, mas ninguém sabe onde os dados foram parar.",
+      "exemplo_pratico": "Um colaborador cola um contrato confidencial em um chatbot gratuito para resumir. Uma política de uso de IA com ferramentas aprovadas reduz esse risco.",
+      "fonte": null,
+      "veja_tambem": [
+        "LGPD"
+      ]
+    },
+    {
+      "termo": "Avaliação (evals)",
+      "nivel": 11,
+      "definicao": "Conjunto de testes, com perguntas e respostas esperadas, usado para medir se uma solução de IA está acertando antes e depois de cada mudança.",
+      "ilustrando_o_conceito": "É o simulado antes da prova: você só sabe se o aluno melhorou se aplicar sempre as mesmas questões e comparar as notas.",
+      "exemplo_pratico": "Uma equipe separa 100 perguntas reais de clientes com a resposta correta e roda o assistente nelas toda vez que troca o prompt ou o modelo.",
+      "fonte": null,
+      "veja_tambem": [
+        "Agente de IA"
+      ]
+    },
+    {
+      "termo": "Multimodalidade",
+      "nivel": 12,
+      "definicao": "Capacidade de um modelo de IA de entender e gerar mais de um tipo de conteúdo, como texto, imagem, áudio e vídeo.",
+      "ilustrando_o_conceito": "Em vez de um especialista que só lê, é um colega que lê o relatório, olha o gráfico e ouve o áudio da reunião antes de responder.",
+      "exemplo_pratico": "Você fotografa um quadro branco cheio de anotações e pede à IA que transforme a foto em uma ata organizada com responsáveis e prazos.",
+      "fonte": null,
+      "veja_tambem": [
+        "Modelo de linguagem (LLM)"
+      ]
+    }
+  ]
+}
